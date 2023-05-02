@@ -1,0 +1,1 @@
+La página debería ser amigable, sin embargo algunas funciones pueden ser distintas o nuevas, se describen algunas funciones comúnes que se pueden encontrar.
