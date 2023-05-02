@@ -8,6 +8,7 @@ La barra de navegación es un elemento que te permitirá moverte por toda la pá
 - Fórmulas: Te llevará al menú para seleccionar la fórmula que buscas.
 - Extras: Utilidades que no pudieron ser introducidas cómo fórmulas.
 - Acerca de: Conoce más acerca del proyecto
+
 Adicionalmente la barra incluye dos botones, el primero con el ícono de GitHub te permitirá ir a la página que contiene los repositorios. El otro botón alterna entre el modo claro y oscuro de la página.
 
 ## Páginas de fórmulas
